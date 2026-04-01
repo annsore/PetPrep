@@ -13,7 +13,6 @@ namespace PetPrep.Pages
     public class IndexModel : PageModel
     {
         private readonly PetPrep.Data.ApplicationDbContext _context;
-
         public IndexModel(PetPrep.Data.ApplicationDbContext context)
         {
             _context = context;
@@ -21,9 +20,5 @@ namespace PetPrep.Pages
 
         public IList<Pet> Pet { get;set; } = default!;
 
-        public async Task OnGetAsync()
-        {
-            Pet = await _context.Pets.ToListAsync();
-        }
     }
 }
