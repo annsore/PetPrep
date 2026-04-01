@@ -15,6 +15,10 @@ namespace PetPrep.Models
 
         public DateTime? DateOfBirth { get; set; }
 
-        public string? Allergies { get; set; } 
+        public string? Allergies { get; set; }
+
+        public string? OwnerId { get; set; }
+
+        public ApplicationUser? Owner { get; set; }
     }
 }
